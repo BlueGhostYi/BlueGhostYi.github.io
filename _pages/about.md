@@ -189,11 +189,13 @@ Lei Sang, Yang Hu, **Yi Zhang**, Yiwen Zhang. Applied Intelligence, 2024.
 
 # 🎖 Honors and Awards
 
-🏆China National Scholarship (Ranked 2nd in the School of Computer Science and Technology, Ministry of Education of China, 2025)
+🏆ACF Outstanding Doctoral Dissertation Award (Anhui Computer Federation, 2026)
 
-🏆China National Scholarship (Ranked 1st in the School of Computer Science and Technology, Ministry of Education of China, 2024)
+🏆China National Scholarship (Ranked 2nd, Ministry of Education of China, 2025)
 
-🏆First-Class Academic Scholarship (Awarded consecutively from 2020 to 2024, Anhui University)
+🏆China National Scholarship (Ranked 1st, Ministry of Education of China, 2024)
+
+🏆First-Class Academic Scholarship (Awarded consecutively from 2020 to 2026, Anhui University)
 
 🏆Outstanding Graduate of Higher Education Institutions in Anhui Province, China (Anhui Provincial Department of Education, 2023)
 
